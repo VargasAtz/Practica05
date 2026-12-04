@@ -1,4 +1,4 @@
-# 🌡️ Práctica: Sistema automatizado de control térmico con ajuste analógico por potenciómetros en ESP32
+# 🌡️ Práctica: Monitor de Voltaje y Temperatura con ESP32
 
 ---
 
